@@ -1,1 +1,1 @@
-# dự án phân tích dữ liệu
+# Luyện tập các thao tác cơ bản với Git
